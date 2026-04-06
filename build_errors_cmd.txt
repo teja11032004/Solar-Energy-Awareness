@@ -1,0 +1,9 @@
+Analyzing login...                                              
+
+warning - Unused import: 'vendor_locator_screen.dart' - lib\screens\home_screen.dart:2:8 - unused_import
+warning - The value of the field '_currentIndex' isn't used - lib\screens\home_screen.dart:20:7 - unused_field
+  error - Expected to find ')' - lib\screens\home_screen.dart:103:9 - expected_token
+warning - The declaration '_buildHomeView' isn't referenced - lib\screens\home_screen.dart:138:10 - unused_element
+   info - Unnecessary use of 'toList' in a spread - lib\screens\vendor_locator_screen.dart:260:18 - unnecessary_to_list_in_spreads
+
+5 issues found. (ran in 2.3s)
